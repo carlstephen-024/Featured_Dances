@@ -1,0 +1,43 @@
+/* Simple CSS for Hiphop Dance Feature Page */
+
+/* Uniform Header Styles */
+.uniform-header {
+    background-color: #007bff; /* Blue background for uniformity */
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+/* Body Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa; /* Light gray background for better readability */
+}
+
+/* Footer Styles (Black Area Only) */
+.footer-black {
+    background-color: black;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin-top: 50px; /* Add some space above footer */
+}
+
+/* Additional simple styles for sections */
+section h3 {
+    color: #007bff; /* Blue headings for consistency */
+    margin-bottom: 15px;
+}
+
+section p {
+    line-height: 1.6; /* Improve readability */
+}
+/*gallery section*/
+.gallery img {
+    transition: transform 0.3s ease; /* Simple hover effect for gallery */
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
